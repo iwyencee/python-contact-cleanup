@@ -12,7 +12,7 @@ def phone(value):
     raw = text(value)
     if not raw:
         return ""
-    if not re.fullmatch(r"\+?[\d\s()\-]+", raw):
+    if not re.fullmatch(r"\+?[\d\s().\-]+", raw):
         raise InputError("Телефон содержит буквы, добавочный номер или неподдерживаемые символы")
     digits = re.sub(r"\D", "", raw)
     if len(digits) == 10:
