@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+~$*
+.build-*/
+*.tmp
+.pytest_cache/
+private-data/
+.local-python-path.txt
+*.inspect.ndjson

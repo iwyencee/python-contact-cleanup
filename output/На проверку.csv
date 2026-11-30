@@ -1,0 +1,7 @@
+﻿Файл;Строка файла;Причина;Исходные данные
+customers.csv;74;Некорректный формат email;"{""customer_id"": ""X03"", ""name"": ""Андрей Смирнов"", ""phone"": """", ""email"": ""bad-at-email""}"
+customers.csv;75;Поддерживается телефон +7, 8 или локальный номер из 10 цифр;"{""customer_id"": ""X04"", ""name"": ""Кирилл Иванов"", ""phone"": ""1234"", ""email"": ""kirill@example.com""}"
+customers.csv;76;Не заполнено поле name;"{""customer_id"": ""X05"", ""name"": """", ""phone"": ""+7 (000) 000-10-05"", ""email"": ""blank@example.com""}"
+customers.csv;77;Нет телефона и email;"{""customer_id"": ""X06"", ""name"": ""Юлия Новикова"", ""phone"": """", ""email"": """"}"
+customers.csv;72;Общий контакт при разных данных: нужна ручная проверка всей группы;"{""customer_id"": ""X01"", ""name"": ""Иван Петров"", ""phone"": ""+7 (000) 000-10-01"", ""email"": ""ivan@example.com""}"
+customers.csv;73;Общий контакт при разных данных: нужна ручная проверка всей группы;"{""customer_id"": ""X02"", ""name"": ""Ирина Петрова"", ""phone"": ""+7 (000) 000-10-01"", ""email"": ""irina@example.com""}"
